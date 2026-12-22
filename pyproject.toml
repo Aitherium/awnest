@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Prove there is a human before you let them into the nest — a fail-closed human-check gate with bound, offline-verifiable attestations."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "Apache-2.0" }
+license = { text = "LicenseRef-MITNC-1.0" }
 dependencies = [
     "httpx>=0.25.0",
 ]
